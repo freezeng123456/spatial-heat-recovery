@@ -1,0 +1,1 @@
+The frozen harness stopped before generating fields. Python resolved verify to the reference author's development script instead of the scalar verifier. Only the seed file existed. Resume with the original seed and prioritize mass_rule on the import path. No method, reference, field, protocol, trial or input changed. FROZEN.sha256 and the original run.log remain intact.

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "work/replication/path_bench/run.py", line 25, in <module>
+    from safe import enclose
+  File "work/replication/mass_rule/safe.py", line 13, in <module>
+    from verify import certify,witness,ctx
+ImportError: cannot import name 'certify' from 'verify' (work/replication/path_reference/verify.py)
