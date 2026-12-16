@@ -1,0 +1,23 @@
+{
+  "red_team_v5": {
+    "woodbury_b4_n1024": {
+      "rel_res": 6.768173484746768e-11,
+      "time_ms": 0.604
+    }
+  },
+  "benchmarks": {
+    "1d_adjoint_ols_20db": {
+      "rel_a": 0.599192218750432,
+      "iters": 18.0,
+      "elapsed_ms": 27.10829100000001
+    },
+    "1d_homotopy_ssn": {
+      "rel_err": 0.01442489432136949,
+      "total_ssn_iters": 11
+    },
+    "2d_petrov_galerkin_20db": {
+      "rel_a": 0.09839852715816641
+    }
+  },
+  "elapsed_s": 0.036
+}
