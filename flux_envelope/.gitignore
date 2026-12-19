@@ -1,0 +1,8 @@
+__pycache__/
+*.so
+*.pyc
+pair_extended
+*.log
+*.typ
+page*.png
+plot*.svg

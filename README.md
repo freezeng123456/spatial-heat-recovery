@@ -2,6 +2,12 @@
 
 Consider the heat returned to a fixed left-quarter sensor on an insulated unit interval at time 0.08. The experiment varies the number of cells while keeping the physical sensor and source fixed. Face conductivities are unknown and lie in [0.3, 3].
 
+## Cell averages at one shift
+
+The [flux-envelope study](flux_envelope/README.md) treats a fixed source and sensor with noisy cell averages of the normalized shifted field. It includes the [algorithm and proofs (PDF)](flux_envelope/flux_envelope_recovery.pdf), [earlier stability and lower-bound analysis (PDF)](flux_envelope/audit/heat_novelty_theory.pdf), and reproducible code and tables. Both manuscripts are research drafts in Chinese.
+
+In 1,280 held-out synthetic cases, the corrected envelope and the flux LP had mean absolute relative heat errors of 0.3515% and 0.3658%, respectively. The LP was better for globally saturated materials and regularized nonlinear least squares was better for the near-boundary group. The study times recovery and heat evaluation after observing the data. The mesh comparison below includes acquisition and uses a different noise model.
+
 ## What spatial data can change
 
 For a conservative path, the [projection argument](outputs/Renewal/fixed-path.md) proposes a mesh-independent error bound proportional to the Euclidean error in one spatial solution at a real shift. A separate [scalar obstruction](outputs/Renewal/path-scalar-gap.md) concerns a record of scalar readings with arbitrary bounded errors. When the reaction is also unknown, the [extension](outputs/Renewal/reaction.md) proposes a stopping rule with a finite mesh-independent number of shifts. A useful numerical bound on that count is open.
